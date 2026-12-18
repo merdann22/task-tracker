@@ -1,8 +1,8 @@
-[Открыть демо-версию](https://task-tracker-orcin-five.vercel.app/)
-
 # Task Tracker
 
 Task Tracker — это простое приложение для управления задачами в формате Kanban Board, разработанное на React.
+
+[Открыть демо-версию](https://task-tracker-orcin-five.vercel.app/)
 
 Проект позволяет перемещать задачи между этапами выполнения:
 
@@ -11,16 +11,16 @@ Task Tracker — это простое приложение для управл�
 - In Progress
 - Finished
 
-## Preview
+## Скриншоты
 
 
-### Desktop
+### Десктопная версия
 
 ![Desktop Version](./screenshots/Tack-PC.png)
 ![Desktop Version](./screenshots/Tack-PC.2.png)
 ![Desktop Version](./screenshots/Tack-PC.3.png)
 
-### Mobile
+### Мобильная версия
 
 ![Mobile Version](./screenshots/Tack-Mobile%20(iphone%2014%20pro).png)
 
